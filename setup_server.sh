@@ -6,7 +6,7 @@ if [ "$EUID" -ne 0 ]; then
   exit 1
 fi
 
-SETUP_DIR="/opt/ai_setup"
+SETUP_DIR="/opt/setup-dev-env"
 mkdir -p "$SETUP_DIR"
 
 # Copy templates and the core engine to the global staging area

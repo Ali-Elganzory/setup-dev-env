@@ -12,7 +12,7 @@ if [ "$#" -eq 0 ]; then
     exit 1
 fi
 
-SETUP_DIR="/opt/ai_setup"
+SETUP_DIR="/opt/setup-dev-env"
 
 # Verify the server has been initialized
 if [ ! -d "$SETUP_DIR" ]; then
