@@ -1,4 +1,4 @@
-# AI Development Environment Setup
+# Development Environment Setup
 
 This repository contains automated provisioning scripts to configure a standardized AI development environment. It supports both full-server multi-user rollouts with a unified cache, and individual local machine setups.
 
