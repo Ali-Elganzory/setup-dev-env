@@ -10,7 +10,7 @@ SETUP_DIR="/opt/setup-dev-env"
 mkdir -p "$SETUP_DIR"
 
 # Copy templates and the core engine to the global staging area
-cp template.zshrc template.tmux.conf setup_user_env.sh "$SETUP_DIR/"
+cp template.zshrc template.tmux.conf template.p10k.zsh setup_user_env.sh "$SETUP_DIR/"
 chmod +x "$SETUP_DIR/setup_user_env.sh"
 
 echo "--- Starting AI Server Setup ---"

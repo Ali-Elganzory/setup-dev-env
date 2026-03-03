@@ -24,5 +24,6 @@ git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 # 5. Copy Configurations
 cp "$TEMPLATE_DIR/template.zshrc" ~/.zshrc
 cp "$TEMPLATE_DIR/template.tmux.conf" ~/.tmux.conf
+cp "$TEMPLATE_DIR/template.p10k.zsh" ~/.p10k.zsh
 
 echo "User environment configuration complete."
