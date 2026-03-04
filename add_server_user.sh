@@ -34,8 +34,8 @@ for NEW_USER in "$@"; do
     # Generate a random 12-character password
     PASSWORD=$(openssl rand -base64 12)
 
-    # Create user with zsh, create home dir, and add to the shared ai-team cache group
-    useradd -m -s /usr/bin/zsh -G ai-team "$NEW_USER"
+    # Create user with zsh, create home dir, and add to the shared dev-team cache group
+    useradd -m -s /usr/bin/zsh -G dev-team,sudo "$NEW_USER"
     
     # Set the generated password
     echo "$NEW_USER:$PASSWORD" | chpasswd
